@@ -1,0 +1,143 @@
+
+Bootstrap CSS -> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+Bootstrap JS -> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+ ========= HTML Codes =========
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3 sticky-top">
+    <div class="container">
+
+    <a class="navbar-brand fw-bold fs-4" href="index.html">WeebSearch</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+
+            <li class="nav-item"><a class="nav-link fw-semibold" href="discover.html">Discover</a></li>
+
+            <li class="nav-item"><a class="nav-link fw-semibold" href="#">Favorites</a></li>
+
+            <li class="nav-item"><a class="nav-link fw-semibold" href="#">About</a></li>
+
+            <li class="nav-item"><a id="navLogin" class="nav-link fw-semibold" data-bs-toggle="modal" data-bs-target="#authModal">Login</a></li>
+
+            <li class="nav-item"><a id="navProfile" class="nav-link fw-semibold" href="profile.html">Profile</a></li>
+
+            <li class="nav-item"><a id="navLogout" class="nav-link fw-semibold" href="#">Logout</a></li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- Footer -->
+<footer class="footer-section py-4 mt-5">
+  <div class="container text-center">
+
+    <!-- Logo / Brand -->
+    <h4 class="fw-bold mb-2">WeebSearch</h4>
+
+    <!-- Subtitle -->
+    <p class="text-muted small mb-3">Explore Anime • Discover Manga • Save Your Favorites</p>
+
+    <!-- Footer Links -->
+    <div class="footer-links mb-3">
+      <a href="#" class="footer-link">Home</a>
+      <a href="#" class="footer-link">Discover</a>
+      <a href="#" class="footer-link">Favorites</a>
+      <a href="#" class="footer-link">About</a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="text-muted small mb-0">© 2025 WeebSearch. All rights reserved.</p>
+
+  </div>
+</footer>
+
+
+<!-- Auth Modal -->
+<div class="modal fade" id="authModal" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+
+      <!-- Close Button -->
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <!-- LOGIN VIEW -->
+      <div id="loginView">
+
+        <h3 class="text-center mb-3">Welcome Back</h3>
+        <p class="text-center text-muted mb-4">Login to continue</p>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Email</label>
+          <input type="email" class="form-control" id="loginEmail" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Password</label>
+          <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password">
+        </div>
+
+        <button class="btn btn-primary w-100 fw-semibold mt-2" id="loginBtn">
+          Login
+        </button>
+
+        <p class="text-center mt-3">
+          Don't have an account?<a href="#" id="showSignup" class="fw-semibold">Sign Up</a>
+        </p>
+
+      </div>
+
+      <!-- SIGNUP VIEW -->
+      <div id="signupView" style="display: none;">
+
+        <h3 class="text-center mb-3">Create Account</h3>
+        <p class="text-center text-muted mb-4">Join WeebSearch today</p>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Username</label>
+          <input type="text" class="form-control" id="signupUsername" placeholder="Choose a username">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Email</label>
+          <input type="email" class="form-control" id="signupEmail" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Password</label>
+          <input type="password" class="form-control" id="signupPassword" placeholder="Create a password">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Confirm Password</label>
+          <input type="password" class="form-control" id="signupConfirm" placeholder="Confirm your password">
+        </div>
+
+        <button class="btn btn-primary w-100 fw-semibold mt-2" id="signupBtn">Sign Up</button>
+
+        <p class="text-center mt-3">
+          Already have an account?<a href="#" id="showLogin" class="fw-semibold">Log In</a>
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+========= CSS =========
+

@@ -1,0 +1,109 @@
+
+/* ================= Theme =========================== */
+
+
+/* ================================================== */
+
+html, body {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-bottom: 0 !important;
+}
+
+/* Navbar */
+.navbar {
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  margin-left: 10px;
+  font-size: 0.95rem;
+}
+
+.nav-item a {
+    cursor: pointer;
+}
+
+/* .nav-link:hover {
+  color: #6C5CE7 !important;
+} */
+
+/* Footer Section */
+.footer-section {
+  background: linear-gradient(to bottom, #111113, #0b0b0d);
+  color: #ffffff;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: auto;
+  margin-bottom: 0 !important;
+}
+
+.footer-section p, .footer-link {
+  color: #d6d6d6;
+  font-size: 0.9rem;
+}
+
+.footer-links .footer-link {
+  margin: 0 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-section p.text-muted {
+  color: #b5b5b5 !important;
+}
+
+/* .footer-links .footer-link:hover {
+  color: #6C5CE7;
+} */
+
+.footer-section h4 {
+  letter-spacing: 0.5px;
+}
+
+
+/* Anime Modals */
+.modal-body img {
+  max-height: 350px;
+  object-fit: cover;
+}
+
+
+/* Favorites button */
+#favoriteBtn {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  position: absolute;
+
+  top: 50%;
+  right: 30px !important; 
+  transform: translateY(-50%);
+  background: #ffffff;
+}
+
+#favoriteBtn:hover {
+  background-color: #ffe6e6;
+}
+
+.fav-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}

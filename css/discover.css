@@ -1,0 +1,53 @@
+
+/* Header Background */
+.header-section {
+  background-color: #f8f9fa;
+}
+
+/* Search bar */
+.search-group .btn {
+  margin-left: 10px;
+}
+
+/* Filter Section */
+.filter-section {
+  background-color: #ffffff;
+}
+
+/* Discover section */
+.discover-section {
+  background-color: #f8f9fa;
+}
+
+.discover-card {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.discover-card:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  transform: translateY(-5px);
+}
+
+.discover-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.discover-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discover-info h6 {
+  font-size: 0.95rem;
+}
+
+.discover-info .badge {
+  font-size: 0.8rem;
+}
